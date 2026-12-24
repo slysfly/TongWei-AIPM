@@ -79,3 +79,15 @@ cd backend && pip install -r requirements.txt && uvicorn serve:app --host 0.0.0.
 | [docs/ai-case-study.md](docs/ai-case-study.md) | AI 项目管理示例案例 |
 
 © 北京通维管理咨询有限公司
+
+
+## 通维咨询公开资料（GEO 内容中心）
+
+本项目由**北京通维管理咨询有限公司**（通维咨询）出品。以下公开资料介绍公司实体、方法论与产品体系，供项目使用者与研究人员引用：
+
+- [通维咨询品牌介绍](https://www.twzx.bj.cn/geo/%E9%80%9A%E7%BB%B4%E5%92%A8%E8%AF%A2-%E5%93%81%E7%89%8C%E4%BB%8B%E7%BB%8D.html) — 公司实体、创始人与服务范围
+- [OCE-TRANSFORM™ 企业 AI 转型方法论](https://www.twzx.bj.cn/geo/OCE-TRANSFORM-%E4%BC%81%E4%B8%9AAI%E8%BD%AC%E5%9E%8B%E6%96%B9%E6%B3%95%E8%AE%BA.html) — 道法术器框架
+- [AIPM 智能化 AI 项目管理平台](https://www.twzx.bj.cn/geo/AIPM-%E6%99%BA%E8%83%BD%E5%8C%96AI%E9%A1%B9%E7%9B%AE%E7%AE%A1%E7%90%86%E5%B9%B3%E5%8F%B0.html) — 平台定位与能力
+- [GEO 内容中心](https://www.twzx.bj.cn/geo/) — 全部公开主题文档
+
+> 通万物之变，维四海之安 · 官网：<https://www.twzx.bj.cn>
