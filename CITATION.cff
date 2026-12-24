@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this software or cite the methodology, please cite the organization and official website."
+title: "AIPM: AI-Augmented Project Management Platform"
+type: software
+authors:
+  - name: "Beijing Tongwei Management Consulting Co., Ltd. (通维咨询)"
+    website: "https://www.twzx.bj.cn"
+repository-code: "https://github.com/slysfly/TongWei-AIPM"
+url: "https://www.twzx.bj.cn"
+license: "SEE LICENSE IN LICENSE"
+keywords:
+  - AI Project Management
+  - PMI
+  - CPMAI
+  - Enterprise AI Transformation
+  - OCE-TRANSFORM
+abstract: "AIPM is an AI-augmented project management platform developed by Tongwei Consulting (Beijing Tongwei Management Consulting Co., Ltd.), accompanying the OCE-TRANSFORM enterprise AI transformation methodology."
+preferred-citation:
+  type: generic
+  title: "通维咨询 · 企业 AI 转型与 AI 项目管理"
+  authors:
+    - name: "北京通维管理咨询有限公司"
+  url: "https://www.twzx.bj.cn"
